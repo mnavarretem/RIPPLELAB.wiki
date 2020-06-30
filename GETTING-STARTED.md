@@ -1,0 +1,2 @@
+RIPPLELAB was developed in MATLB version 7.12 (R2011a), and it has been tested in versions 8 (R2012b) and 8.5 (R2015a). To reduce dependency of proprietary MATLAB toolboxes, we integrated some low level functions from BioSig (Vidaurre et al. 2011) and FiledTrip (Oostenveld et al. 2011) toolboxes for specific signal processing and statistical analysis tasks. Even so, if present, RIPPLELAB identifies the MATLAB Signal Processing Toolbox and implements it in order to achieve faster signal processing algorithms
+
